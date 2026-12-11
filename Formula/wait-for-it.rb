@@ -8,7 +8,6 @@ class WaitForIt < Formula
   homepage "https://github.com/vishnubob/wait-for-it"
   url "https://github.com/vishnubob/wait-for-it.git", revision: COMMIT
   version COMMIT
-  sha256 "8a841290928ba4aa930089a16b8b31eb24f0cfd036dd8ee88be371130eb85961"
   license "MIT"
   head "https://github.com/vishnubob/wait-for-it.git", branch: "master"
 
